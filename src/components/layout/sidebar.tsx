@@ -209,7 +209,7 @@ export function Sidebar({ collapsed, mobileOpen, onMobileClose }: SidebarProps) 
         </Link>
         {!collapsed ? (
           <p className="px-3 pt-1 text-[11px] leading-4 text-white/35">
-            © 2026 Invoice Sheriff · v0.1.0
+            © 2026 InvoiceAgent · v0.1.0
           </p>
         ) : null}
       </div>

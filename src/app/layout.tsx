@@ -25,8 +25,8 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Invoice Sheriff",
-  description: "Autonomous Invoice Verification",
+  title: "InvoiceAgent — Autonomous Invoice Verification",
+  description: "Autonomous invoice verification: GLM extraction, PO matching, deterministic policy gate, append-only audit.",
   icons: {
     icon: [{ url: "/icon.svg", type: "image/svg+xml" }, { url: "/favicon.ico", sizes: "any" }],
   },
